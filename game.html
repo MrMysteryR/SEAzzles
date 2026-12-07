@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Puzzle</title>
+        <link rel="stylesheet" href="game-style.css">
+        <link href="site-style.css" rel="stylesheet">
+        <script src="functions/game-function.js"></script>
+        <script src="functions/music.js"></script>
+        <script src="functions/auth.js"></script>
+    </head>
+
+    <body>
+        <div class="header" id="header">
+            <a href="menu.html">
+                <button class="left-header-btn header-btn" id="back-header-btn">
+                    <img id="back-btn-img" class="header-btn-img" src="assets/header/back.png">
+                </button>
+            </a>
+            <button class="right-header-btn header-btn" id="mute-header-btn">
+                <img id="mute-btn-img" class="header-btn-img" src="assets/header/volume.png">
+            </button>
+        </div>
+
+        <div id="container">
+            <div id="complete"></div>
+           <div id="game">
+               <div id="board"></div>
+               <h2>Correct: <span id="turns">0</span> / 25</h2>
+           </div>
+       </div>
+       <button id="resetButton">Reset</button>
+       <div id="fact-container"></div>
+    </body>
+</html>
